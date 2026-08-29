@@ -8,7 +8,7 @@ const app = express();
 app.use(express.json());
 
 app.get('/', (req, res) => {
-  res.send({ message: 'Hello Sunrise  123' });
+  res.send({ message: 'Hello Sunrise' });
 });
 
 app.use("/products",productsRouter);
